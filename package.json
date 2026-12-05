@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node tools/serve.mjs",
     "tracker": "TRACKER_ROOT=$PWD node tools/swarm-tracker/dashboard/server.mjs",
+    "tracker:record": "TRACKER_ROOT=$PWD TRACKER_URL=\"${TRACKER_URL:-http://127.0.0.1:${TRACKER_PORT:-4780}/?poll&rec=1}\" node tools/swarm-tracker/bin/recorder.mjs",
     "plan": "TRACKER_ROOT=$PWD node tools/swarm-tracker/bin/swarm-plan.mjs",
     "test": "node --test test/*.test.mjs test/kits/*.test.mjs test/lib/*.test.mjs"
   },
